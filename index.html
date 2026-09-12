@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jeevansh Bhatia — AI Engineer | RAG Systems & Agentic Pipelines</title>
+  <meta name="description" content="Jeevansh Bhatia — AI Engineer specializing in Retrieval-Augmented Generation (RAG) and agentic LLM pipelines for cybersecurity and applied ML." />
+  <meta name="keywords" content="Jeevansh Bhatia, AI Engineer, RAG, LangChain, LangGraph, Agentic Pipelines, Machine Learning, Cybersecurity" />
+  <meta property="og:title" content="Jeevansh Bhatia — AI Engineer" />
+  <meta property="og:description" content="Building retrieval-grounded LLM systems and multi-agent security tooling." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Particle Canvas Background -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-logo">JB <span class="logo-slash">/&gt;</span></a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#tech" class="nav-link">Tech</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hackathons" class="nav-link">Hackathons</a>
+        <a href="#github" class="nav-link">Activity</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </div>
+      <a href="mailto:jeevanshbhatia@gmail.com" class="btn-primary nav-cta">Hire Me</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- Mobile Nav Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#about" class="mobile-nav-link">About</a>
+    <a href="#tech" class="mobile-nav-link">Tech</a>
+    <a href="#projects" class="mobile-nav-link">Projects</a>
+    <a href="#hackathons" class="mobile-nav-link">Hackathons</a>
+    <a href="#github" class="mobile-nav-link">Activity</a>
+    <a href="#contact" class="mobile-nav-link">Contact</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="hero-left">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Available for Opportunities</span>
+        </div>
+
+        <h1 class="hero-title">
+          <span class="hero-name-white">JEEVANSH</span>
+          <span class="hero-name-gradient">BHATIA</span>
+        </h1>
+
+        <div class="hero-roles">
+          <span class="role-bracket">[</span>
+          <span class="typewriter" id="typewriter"></span>
+          <span class="cursor-blink">_</span>
+          <span class="role-bracket">]</span>
+        </div>
+
+        <p class="hero-bio">
+          Building retrieval-grounded LLM systems and multi-agent security tooling. 
+          RAG pipelines, agentic architectures, and applied cybersecurity from 
+          <span class="accent-cyan">Patiala, Punjab, India</span>.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary">Explore Work</a>
+          <a href="#contact" class="btn-secondary">Let's Connect</a>
+          <a href="https://github.com/jeevanshbhatia650-rgb" target="_blank" rel="noopener" class="btn-icon" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://linkedin.com/in/jeevansh-bhatia-1a3884379" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="https://huggingface.co/jeevrtxg" target="_blank" rel="noopener" class="social-link" aria-label="Hugging Face">🤗</a>
+          <a href="https://kaggle.com/jeevanshbhatia" target="_blank" rel="noopener" class="social-link" aria-label="Kaggle">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.334z"/></svg>
+          </a>
+          <a href="mailto:jeevanshbhatia@gmail.com" class="social-link" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="avatar-container">
+          <div class="avatar-glow-ring"></div>
+          <div class="avatar-hex">
+            <div class="avatar-inner">
+              <div class="avatar-placeholder">
+                <span class="avatar-initials">JB</span>
+              </div>
+            </div>
+          </div>
+          <div class="floating-badge badge-1">
+            <span class="badge-dot cyan"></span>
+            <span>LangGraph & LangChain</span>
+          </div>
+          <div class="floating-badge badge-2">
+            <span class="badge-dot indigo"></span>
+            <span>RAG Systems</span>
+          </div>
+          <div class="floating-badge badge-3">
+            <span class="badge-dot emerald"></span>
+            <span>Thapar Institute, CSE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-tag">// 01 — ABOUT</div>
+      <h2 class="section-title">WHO <span class="gradient-text">I AM</span></h2>
+
+      <div class="about-grid">
+        <div class="about-left">
+          <div class="glass-card about-bio-card">
+            <p class="about-bio">
+              B.Tech in Computer Science and Engineering at <span class="accent-cyan">Thapar Institute of Engineering & Technology</span> (Aug 2025 – May 2029). 
+              Focused on building LLM systems that reason over retrieved evidence rather than parametric memory alone — spanning 
+              <span class="accent-indigo">RAG pipelines</span>, <span class="accent-cyan">agentic architectures</span>, and applied cybersecurity tooling.
+            </p>
+            <div class="edu-detail">
+              <span class="mono-tag">B.Tech CSE · TIET · 2025–2029</span>
+            </div>
+          </div>
+
+          <div class="skills-cloud">
+            <span class="skill-tag">RAG Pipelines</span>
+            <span class="skill-tag">LangGraph</span>
+            <span class="skill-tag">LangChain</span>
+            <span class="skill-tag">Agentic AI</span>
+            <span class="skill-tag">ChromaDB</span>
+            <span class="skill-tag">Cybersecurity</span>
+            <span class="skill-tag">Prompt Engineering</span>
+            <span class="skill-tag">Vector Embeddings</span>
+            <span class="skill-tag">OpenRouter</span>
+            <span class="skill-tag">Hugging Face</span>
+            <span class="skill-tag">Python</span>
+            <span class="skill-tag">IoT / Edge AI</span>
+          </div>
+        </div>
+
+        <div class="about-right">
+          <div class="stat-cards-grid">
+            <div class="glass-card stat-card" data-target="3">
+              <div class="stat-number" data-count="3">0</div>
+              <div class="stat-label">Featured Projects</div>
+            </div>
+            <div class="glass-card stat-card" data-target="4">
+              <div class="stat-number" data-count="4">0</div>
+              <div class="stat-label">Competitions Entered</div>
+            </div>
+            <div class="glass-card stat-card" data-target="1">
+              <div class="stat-number" data-count="1">0</div>
+              <div class="stat-label">Hackathon Win</div>
+            </div>
+            <div class="glass-card stat-card">
+              <div class="stat-number">∞</div>
+              <div class="stat-label">Things to Build</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TECH STACK ===== -->
+  <section id="tech" class="section">
+    <div class="container">
+      <div class="section-tag">// 02 — ARSENAL</div>
+      <h2 class="section-title">TECH <span class="gradient-text">STACK</span></h2>
+      <p class="section-sub">Hover to illuminate · Drag to orbit</p>
+
+      <!-- 3D Canvas for Tech Orbit -->
+      <div class="tech-canvas-wrap">
+        <canvas id="techOrbitCanvas"></canvas>
+        <div class="tech-tooltip" id="techTooltip"></div>
+      </div>
+
+      <!-- Category Legend -->
+      <div class="tech-legend">
+        <div class="tech-category">
+          <span class="cat-dot cyan"></span>
+          <span class="cat-label">Languages</span>
+          <div class="cat-tags">
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">C++</span>
+            <span class="tech-tag">Kotlin</span>
+            <span class="tech-tag">Bash/Shell</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <span class="cat-dot indigo"></span>
+          <span class="cat-label">ML / Data</span>
+          <div class="cat-tags">
+            <span class="tech-tag">NumPy</span>
+            <span class="tech-tag">Pandas</span>
+            <span class="tech-tag">Matplotlib</span>
+            <span class="tech-tag">Scikit-learn</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <span class="cat-dot emerald"></span>
+          <span class="cat-label">AI / LLM</span>
+          <div class="cat-tags">
+            <span class="tech-tag">LangGraph</span>
+            <span class="tech-tag">LangChain</span>
+            <span class="tech-tag">RAG</span>
+            <span class="tech-tag">Hugging Face</span>
+          </div>
+        </div>
+        <div class="tech-category">
+          <span class="cat-dot orange"></span>
+          <span class="cat-label">Infra / Tools</span>
+          <div class="cat-tags">
+            <span class="tech-tag">MongoDB</span>
+            <span class="tech-tag">ChromaDB</span>
+            <span class="tech-tag">OpenRouter</span>
+            <span class="tech-tag">Linux</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-tag">// 03 — WORK</div>
+      <h2 class="section-title">SELECTED <span class="gradient-text">WORK</span></h2>
+      <p class="section-sub">Recruiter-facing project breakdowns — built to solve real problems.</p>
+
+      <div class="projects-grid">
+
+        <!-- Project 1 -->
+        <div class="glass-card project-card tilt-card" id="project-1">
+          <div class="project-header">
+            <div class="project-status live">● Live</div>
+            <div class="project-links">
+              <a href="https://huggingface.co/jeevrtxg" target="_blank" rel="noopener" class="project-link-icon" aria-label="View on Hugging Face">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm0 2c5.523 0 10 4.477 10 10s-4.477 10-10 10S2 17.523 2 12 6.477 2 12 2z"/></svg>
+              </a>
+            </div>
+          </div>
+          <h3 class="project-title">Cyber-RAG</h3>
+          <p class="project-impact">Retrieval-grounded network intrusion classifier with side-by-side LLM comparison UI.</p>
+          <div class="project-tags">
+            <span class="p-tag">Python</span>
+            <span class="p-tag">LangChain</span>
+            <span class="p-tag">ChromaDB</span>
+            <span class="p-tag">Sentence-Transformers</span>
+            <span class="p-tag">OpenRouter</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Built a semantic-search RAG pipeline over the NSL-KDD network-intrusion dataset, embedding records with <code>nomic-embed-text-v1.5</code> into a 675MB persistent ChromaDB vector store.</li>
+            <li>Retrieves top-5 nearest-neighbor historical attack records to ground <code>Qwen2.5-7B-Instruct</code> for normal/anomaly classification — improving accuracy and explainability over non-RAG baseline.</li>
+            <li>Shipped a live dual-terminal Gradio console comparing baseline-LLM vs. RAG-grounded inference side-by-side, surfacing retrieval's gain in reasoning faithfulness in real time.</li>
+            <li>Deployed on Hugging Face Spaces; resolved Gradio/Starlette version-pinning and server-port conflicts for stable hosting.</li>
+          </ul>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="glass-card project-card tilt-card" id="project-2">
+          <div class="project-header">
+            <div class="project-status winner">★ Winning Project</div>
+            <div class="project-links"></div>
+          </div>
+          <h3 class="project-title">Food Spoilage Detector</h3>
+          <p class="project-impact">Multi-sensor IoT + CV edge system with 95.2% visual accuracy, no cloud dependency.</p>
+          <div class="project-tags">
+            <span class="p-tag">Embedded C</span>
+            <span class="p-tag">Arduino/ESP32</span>
+            <span class="p-tag">Computer Vision</span>
+            <span class="p-tag">Random Forest</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Built a multi-sensor IoT device (ESP32-CAM, MQ-2 gas sensor, LM35 temp sensor, soil/moisture probe, OLED display) for real-time spoilage detection.</li>
+            <li>Hand-coded a supervised Random Forest model in embedded C for on-device edge inference — <strong>89% accuracy</strong> on fused sensor data, entirely on-device with no cloud dependency.</li>
+            <li>Fine-tuned a computer-vision model on labeled fruit images for visual spoilage classification, reaching <strong>95.2% accuracy</strong>.</li>
+          </ul>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="glass-card project-card tilt-card" id="project-3">
+          <div class="project-header">
+            <div class="project-status in-progress">⚙ In Progress</div>
+            <div class="project-links"></div>
+          </div>
+          <h3 class="project-title">Agentic Prompt-Injection Sandbox</h3>
+          <p class="project-impact">Multi-agent LangGraph system for detecting and classifying adversarial prompt injections.</p>
+          <div class="project-tags">
+            <span class="p-tag">LangGraph</span>
+            <span class="p-tag">OpenRouter</span>
+            <span class="p-tag">MCP</span>
+            <span class="p-tag">MiniLM</span>
+            <span class="p-tag">MPNet</span>
+          </div>
+          <ul class="project-bullets">
+            <li>Designing multi-agent architecture where an intent classifier (regex filter + MiniLM fallback) routes queries into prompt-injection, code-execution, research, or hybrid classes.</li>
+            <li>Building dual-vector retrieval (<code>mpnet</code> for prompts, <code>jina-embeddings-code</code> for code) fused via Reciprocal Rank Fusion into a composite safe/suspicious/malicious risk score.</li>
+            <li>Routes across specialized OpenRouter model bundles (DeepSeek-R1, Poolside Laguna, Nemotron), each wired to its own MCP tools — sandboxed VM execution, GitHub/arXiv search, live terminal streaming.</li>
+            <li>Architecting a self-improving vector store that embeds novel sandbox findings and feeds them back into the threat database.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== HACKATHONS ===== -->
+  <section id="hackathons" class="section">
+    <div class="container">
+      <div class="section-tag">// 04 — RECOGNITION</div>
+      <h2 class="section-title">MILESTONES <span class="gradient-text">&amp; WINS</span></h2>
+
+      <!-- Stat Row -->
+      <div class="hack-stats-row">
+        <div class="glass-card hack-stat">
+          <div class="hack-stat-num counter" data-count="4">0</div>
+          <div class="hack-stat-label">Competitions Entered</div>
+        </div>
+        <div class="glass-card hack-stat">
+          <div class="hack-stat-num counter" data-count="1">0</div>
+          <div class="hack-stat-label">Hackathon Wins</div>
+        </div>
+        <div class="glass-card hack-stat">
+          <div class="hack-stat-num">Top 500</div>
+          <div class="hack-stat-label">Best Ranking</div>
+        </div>
+        <div class="glass-card hack-stat">
+          <div class="hack-stat-num">12,000<span class="hack-plus">+</span></div>
+          <div class="hack-stat-label">Participants Beaten</div>
+        </div>
+      </div>
+
+      <!-- Event List -->
+      <div class="hack-events">
+        <div class="glass-card hack-event">
+          <div class="event-left">
+            <div class="event-dot win"></div>
+            <div>
+              <div class="event-title">IoT Innovate X Hackathon</div>
+              <div class="event-sub">CSE Dept &amp; Cosmic Attire, TIET · 2026</div>
+            </div>
+          </div>
+          <div class="event-right">
+            <span class="event-badge winner-badge">Winner</span>
+            <span class="event-project">Food Spoilage Detection System</span>
+          </div>
+        </div>
+        <div class="glass-card hack-event">
+          <div class="event-left">
+            <div class="event-dot highlight"></div>
+            <div>
+              <div class="event-title">Young Tycoons Business Challenge</div>
+              <div class="event-sub">Singapore · 2022</div>
+            </div>
+          </div>
+          <div class="event-right">
+            <span class="event-badge rank-badge">Top 500 / 12,000+</span>
+          </div>
+        </div>
+        <div class="glass-card hack-event">
+          <div class="event-left">
+            <div class="event-dot neutral"></div>
+            <div>
+              <div class="event-title">Dental Hackathon</div>
+              <div class="event-sub">IIT Delhi · 2022</div>
+            </div>
+          </div>
+          <div class="event-right">
+            <span class="event-badge participant-badge">Participant</span>
+          </div>
+        </div>
+        <div class="glass-card hack-event">
+          <div class="event-left">
+            <div class="event-dot neutral"></div>
+            <div>
+              <div class="event-title">Youth Ideathon</div>
+              <div class="event-sub">2022</div>
+            </div>
+          </div>
+          <div class="event-right">
+            <span class="event-badge participant-badge">Participant</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GITHUB ACTIVITY ===== -->
+  <section id="github" class="section">
+    <div class="container">
+      <div class="section-tag">// 05 — ACTIVITY</div>
+      <h2 class="section-title">GITHUB <span class="gradient-text">ACTIVITY</span></h2>
+
+      <div class="github-content">
+
+        <!-- ── Profile Stats Row (from API) ── -->
+        <div class="gh-profile-row">
+          <div class="glass-card gh-profile-card" id="ghProfileCard">
+            <div class="gh-profile-header">
+              <img id="ghAvatar" class="gh-avatar" src="" alt="GitHub Avatar" onerror="this.style.display='none'"/>
+              <div class="gh-profile-info">
+                <div class="gh-name" id="ghName">jeevanshbhatia650-rgb</div>
+                <div class="gh-bio" id="ghBio">Loading profile...</div>
+                <a href="https://github.com/jeevanshbhatia650-rgb" target="_blank" rel="noopener" class="gh-link">github.com/jeevanshbhatia650-rgb ↗</a>
+              </div>
+            </div>
+            <div class="gh-stat-grid">
+              <div class="gh-mini-stat">
+                <div class="gh-mini-num" id="ghRepos">—</div>
+                <div class="gh-mini-label">Public Repos</div>
+              </div>
+              <div class="gh-mini-stat">
+                <div class="gh-mini-num" id="ghStars">—</div>
+                <div class="gh-mini-label">Total Stars</div>
+              </div>
+              <div class="gh-mini-stat">
+                <div class="gh-mini-num" id="ghFollowers">—</div>
+                <div class="gh-mini-label">Followers</div>
+              </div>
+              <div class="gh-mini-stat">
+                <div class="gh-mini-num" id="ghFollowing">—</div>
+                <div class="gh-mini-label">Following</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ── Top Languages (from API) ── -->
+          <div class="glass-card gh-langs-card">
+            <div class="gh-langs-title">
+              <span class="mono-tag">// top languages</span>
+              <span class="gh-langs-sub" id="ghLangsSub">syncing...</span>
+            </div>
+            <div class="gh-langs-bars" id="ghLangsBars">
+              <div class="gh-lang-skeleton"></div>
+              <div class="gh-lang-skeleton" style="width:60%"></div>
+              <div class="gh-lang-skeleton" style="width:45%"></div>
+              <div class="gh-lang-skeleton" style="width:30%"></div>
+            </div>
+            <div class="gh-langs-strip" id="ghLangsStrip"></div>
+          </div>
+        </div>
+
+        <!-- ── Contribution Calendar (from API events) ── -->
+        <div class="glass-card gh-calendar-card">
+          <div class="gh-calendar-header">
+            <span class="mono-tag">// contribution calendar · last 52 weeks</span>
+            <span class="gh-streak" id="ghStreak">loading...</span>
+          </div>
+          <div class="gh-calendar-wrap">
+            <canvas id="ghCalendarCanvas"></canvas>
+          </div>
+          <div class="gh-calendar-legend">
+            <span class="mono-tag" style="margin-right:8px">less</span>
+            <span class="gh-leg-cell" style="background:#0e1117"></span>
+            <span class="gh-leg-cell" style="background:#0d4429"></span>
+            <span class="gh-leg-cell" style="background:#006d32"></span>
+            <span class="gh-leg-cell" style="background:#26a641"></span>
+            <span class="gh-leg-cell" style="background:#39d353"></span>
+            <span class="mono-tag" style="margin-left:8px">more</span>
+          </div>
+        </div>
+
+        <!-- Snake Animation -->
+        <div class="glass-card github-snake-card">
+          <div class="github-snake-label">
+            <span class="mono-tag">// contribution snake animation</span>
+          </div>
+          <div class="snake-wrap">
+            <img
+              src="https://raw.githubusercontent.com/jeevanshbhatia650-rgb/jeevanshbhatia650-rgb/output/github-contribution-grid-snake-dark.svg"
+              alt="GitHub contribution snake animation"
+              class="snake-svg"
+              onerror="this.style.opacity='0.3'; this.alt='Snake SVG not yet generated — set up the GitHub Action in your profile repo'"
+            />
+          </div>
+        </div>
+
+        <!-- ── Repos Grid ── -->
+        <div class="gh-repos-header">
+          <span class="mono-tag">// repositories · sorted by last updated</span>
+          <a href="https://github.com/jeevanshbhatia650-rgb?tab=repositories" target="_blank" rel="noopener" class="gh-see-all">see all →</a>
+        </div>
+        <div class="repos-grid" id="reposGrid">
+          <div class="glass-card repo-placeholder">
+            <div class="repo-loading">Syncing repositories...</div>
+          </div>
+        </div>
+
+      </div><!-- /github-content -->
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="container contact-container">
+      <div class="section-tag">// 06 — CONTACT</div>
+      <h2 class="section-title">LET'S <span class="gradient-text">BUILD</span></h2>
+      <p class="section-sub">Open to research collaborations, AI engineering roles, and interesting problems.</p>
+
+      <div class="glass-card contact-card">
+        <div class="contact-links">
+          <a href="mailto:jeevanshbhatia@gmail.com" class="contact-row" id="contact-email">
+            <div class="contact-icon cyan">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg>
+            </div>
+            <div class="contact-info">
+              <div class="contact-label">Email</div>
+              <div class="contact-value">jeevanshbhatia@gmail.com</div>
+            </div>
+            <div class="contact-arrow">→</div>
+          </a>
+          <a href="https://linkedin.com/in/jeevansh-bhatia-1a3884379" target="_blank" rel="noopener" class="contact-row" id="contact-linkedin">
+            <div class="contact-icon indigo">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="contact-info">
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-value">jeevansh-bhatia-1a3884379</div>
+            </div>
+            <div class="contact-arrow">→</div>
+          </a>
+          <a href="https://github.com/jeevanshbhatia650-rgb" target="_blank" rel="noopener" class="contact-row" id="contact-github">
+            <div class="contact-icon white">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+            </div>
+            <div class="contact-info">
+              <div class="contact-label">GitHub</div>
+              <div class="contact-value">jeevanshbhatia650-rgb</div>
+            </div>
+            <div class="contact-arrow">→</div>
+          </a>
+          <a href="https://huggingface.co/jeevrtxg" target="_blank" rel="noopener" class="contact-row" id="contact-hf">
+            <div class="contact-icon orange">🤗</div>
+            <div class="contact-info">
+              <div class="contact-label">Hugging Face</div>
+              <div class="contact-value">jeevrtxg</div>
+            </div>
+            <div class="contact-arrow">→</div>
+          </a>
+          <a href="https://kaggle.com/jeevanshbhatia" target="_blank" rel="noopener" class="contact-row" id="contact-kaggle">
+            <div class="contact-icon cyan">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.334z"/></svg>
+            </div>
+            <div class="contact-info">
+              <div class="contact-label">Kaggle</div>
+              <div class="contact-value">jeevanshbhatia</div>
+            </div>
+            <div class="contact-arrow">→</div>
+          </a>
+          <div class="contact-row no-link" id="contact-location">
+            <div class="contact-icon emerald">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 0C7.802 0 4 3.403 4 7.602C4 11.8 7.469 16.812 12 24C16.531 16.812 20 11.8 20 7.602C20 3.403 16.199 0 12 0ZM12 11C10.343 11 9 9.657 9 8C9 6.343 10.343 5 12 5C13.657 5 15 6.343 15 8C15 9.657 13.657 11 12 11Z"/></svg>
+            </div>
+            <div class="contact-info">
+              <div class="contact-label">Location</div>
+              <div class="contact-value">Patiala, Punjab, India</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-ctas">
+          <a href="mailto:jeevanshbhatia@gmail.com" class="btn-primary" id="contact-email-btn">Send Me a Message</a>
+          <a href="#" class="btn-secondary" id="contact-resume-btn">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer id="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <span class="nav-logo">JB <span class="logo-slash">/&gt;</span></span>
+        <span class="footer-tagline">Building RAG systems &amp; agentic pipelines.</span>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/jeevanshbhatia650-rgb" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/jeevansh-bhatia-1a3884379" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        </a>
+        <a href="https://huggingface.co/jeevrtxg" target="_blank" rel="noopener" class="social-link" aria-label="Hugging Face" style="font-size:18px">🤗</a>
+        <a href="https://kaggle.com/jeevanshbhatia" target="_blank" rel="noopener" class="social-link" aria-label="Kaggle">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.589-1.448 1.374v5.111c0 .235-.117.352-.351.352H5.505c-.236 0-.354-.117-.354-.352V.353c0-.233.118-.353.354-.353h2.431c.234 0 .351.12.351.353v14.343l6.203-6.272c.165-.165.33-.246.495-.246h3.239c.144 0 .236.06.285.18.046.149.034.255-.036.315l-6.555 6.344 6.836 8.507c.095.104.117.208.07.334z"/></svg>
+        </a>
+      </div>
+      <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+    </div>
+    <div class="footer-bottom">
+      <span class="mono-tag">© 2026 Jeevansh Bhatia · Built with passion in Patiala 🇮🇳</span>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
